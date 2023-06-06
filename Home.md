@@ -43,10 +43,10 @@ pub fn Start() void {
 
 # Learn More
 
-- Objects
-- Camera
-- Input
-- Time
-- Graphics
-- Collisions
-- Physics
+- [Objects](https://github.com/RyanLambe/Zig2D/wiki/Objects)
+- [Camera](https://github.com/RyanLambe/Zig2D/wiki/Camera)
+- [Input](https://github.com/RyanLambe/Zig2D/wiki/Input)
+- [Time](https://github.com/RyanLambe/Zig2D/wiki/Time)
+- [Graphics](https://github.com/RyanLambe/Zig2D/wiki/Graphics)
+- [Collisions](https://github.com/RyanLambe/Zig2D/wiki/Collisions)
+- [Physics](https://github.com/RyanLambe/Zig2D/wiki/Physics)
