@@ -24,7 +24,7 @@ pub fn Stop() void {
 
 Objects are what make up the scene; they can be assigned sprites and positions.
 
-### Here is an example Object:
+### Example Object:
 ```
 // Import types.zig to have access to the Object type
 const types = @import("../Engine/types.zig");
