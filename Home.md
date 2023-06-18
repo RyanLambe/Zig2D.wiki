@@ -87,6 +87,7 @@ pub fn Start() void {
 
 # Learn More
 
+- [Types](https://github.com/RyanLambe/Zig2D/wiki/Types)
 - [Objects](https://github.com/RyanLambe/Zig2D/wiki/Objects)
 - [Camera](https://github.com/RyanLambe/Zig2D/wiki/Camera)
 - [Input](https://github.com/RyanLambe/Zig2D/wiki/Input)
