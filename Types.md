@@ -1,4 +1,3 @@
-# Types
 The file "types.zig" contains all the types to be used.
 ### Types:
 - Colour
