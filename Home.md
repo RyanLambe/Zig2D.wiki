@@ -35,7 +35,7 @@ const objectHandler = @import("../Engine/objectHandler.zig");
 // Create a variable for the Object so that it can be accessed after being created
 var object: *types.Object = undefined;
 
-//Create the object in the Start function so that it is only created once
+// Create the object in the Start function so that it is only created once
 pub fn Start() void {
     object = objectHandler.CreateObject();
 }
