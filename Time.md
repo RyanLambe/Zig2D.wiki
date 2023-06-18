@@ -1,5 +1,3 @@
-# Time
-
 ### Parameters:
 - None
 
