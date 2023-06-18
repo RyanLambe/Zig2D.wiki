@@ -41,6 +41,50 @@ pub fn Start() void {
 }
 ```
 
+# Importing Images
+To use images, you will first need to embed the file into the project.
+
+### Example Image:
+```
+// Embed the image
+const exampleImage = @embedFile("assets/exampleImage.png");
+
+// Set the graphic of the object to use the image
+pub fn Start() void {
+    // To use an image you must provide a pointer to the beginning and the length of the file
+    object.graphic.LoadStaticTexture(&exampleImage[0], exampleImage.len);
+}
+```
+
+# Animated Graphics
+To create animated graphics, you need to embed and set each of the frames of the animation.
+
+### Example Animation:
+```
+// Embed the frames of the animation
+const frame1 = @embedFile("assets/frame1.png");
+const frame2 = @embedFile("assets/frame2.png");
+const frame3 = @embedFile("assets/frame3.png");
+
+// Set the graphic of the object to use the image
+pub fn Start() void {
+    
+    // First the number of frames in the animation must be set
+    object.graphic.SetAnimationLength(3);
+    
+    // Second the frames need to be set
+    object.graphic.LoadAnimationFrame(0, &frame1[0], frame1.len);
+    object.graphic.LoadAnimationFrame(1, &frame2[0], frame2.len);
+    object.graphic.LoadAnimationFrame(2, &frame3[0], frame3.len);
+
+    // Then the frame rate of the animation must be set
+    object.graphic.SetFPS(10);
+
+    // Finally the animation can be played
+    object.graphic.PlayAnimation();
+}
+```
+
 # Learn More
 
 - [Objects](https://github.com/RyanLambe/Zig2D/wiki/Objects)
