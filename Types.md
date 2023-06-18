@@ -2,7 +2,6 @@ The file "types.zig" contains all the types to be used.
 ### Types:
 - Colour
 - Vec2
-- ColliderScale (See Colliders section)
 - Object (See Objects section)
 - Transform (See Objects section)
 - Graphic (See Graphics section)
